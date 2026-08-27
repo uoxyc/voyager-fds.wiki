@@ -1,4 +1,4 @@
-Welcome to the voyager-fds wiki!
+[Welcome to the voyager-fds wiki!](https://github.com/uoxyc/voyager-fds/wiki/Home/)
 
 
 

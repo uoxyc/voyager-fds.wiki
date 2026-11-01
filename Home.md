@@ -1,12 +1,10 @@
 [Welcome to the voyager-fds wiki!](https://github.com/uoxyc/voyager-fds/wiki/Home/)
 
-
-
 # Voyager FDS on a Chip
 
 The computer that left the solar system. On SKY130 silicon.
 
-![Voyager FDS — SKY130 standard cells placed on silicon](voyager_fds_layout.png)
+![Voyager FDS — SKY130 standard cells placed on silicon](https://github.com/uoxyc/voyager-fds/blob/master/voyager_fds_layout.png)
 
 *The Voyager Flight Data Subsystem, placed on SkyWater SKY130 130nm silicon. Each coloured rectangle is a transistor. The green is polysilicon. The pink is metal1. The blue is nwell. The original filled a shoebox. This fits on a grain of sand.*
 
